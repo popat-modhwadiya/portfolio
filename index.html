@@ -3,218 +3,381 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Popat Modhwadiya · Software Engineer</title>
-  <meta name="description" content="Popat Modhwadiya is a software engineer in Ahmedabad building reliable backend systems and production AI pipelines." />
-  <meta property="og:title" content="Popat Modhwadiya · Software Engineer" />
-  <meta property="og:description" content="Reliable backend systems and production AI pipelines." />
+  <title>Popat Modhwadiya</title>
+  <meta name="description" content="Popat Modhwadiya is a backend software engineer in Ahmedabad working with Java, Spring Boot, microservices and production LLM/RAG systems." />
+  <meta property="og:title" content="Popat Modhwadiya · Backend Software Engineer" />
+  <meta property="og:description" content="Java, Spring Boot, microservices and production LLM/RAG systems." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#fbfbfc" />
+  <meta name="theme-color" content="#e7e4df" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <div class="layout">
-    <!-- LEFT: fixed identity column -->
-    <header class="side">
-      <div class="side-top">
-        <p class="kicker"><span class="dot" aria-hidden="true"></span>Open to backend engineering roles</p>
-        <h1 class="name">Popat Modhwadiya</h1>
-        <p class="role">Software Engineer</p>
-        <p class="tagline">I build reliable backend systems and production AI pipelines: async jobs, queues, caching and access control that hold up under real workloads.</p>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#top"><span class="mark">PM</span><span class="logo-name">Popat Modhwadiya</span></a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+      </nav>
+      <a class="btn btn-dark nav-cta" href="mailto:popatmodhwadiyacontact@gmail.com">Email me</a>
+    </div>
+  </header>
 
-        <nav class="toc" aria-label="Sections">
-          <ol>
-            <li><a href="#about"><span class="toc-num">01</span><span class="toc-line"></span><span class="toc-text">About</span></a></li>
-            <li><a href="#experience"><span class="toc-num">02</span><span class="toc-line"></span><span class="toc-text">Experience</span></a></li>
-            <li><a href="#projects"><span class="toc-num">03</span><span class="toc-line"></span><span class="toc-text">Projects</span></a></li>
-            <li><a href="#skills"><span class="toc-num">04</span><span class="toc-line"></span><span class="toc-text">Skills</span></a></li>
-            <li><a href="#education"><span class="toc-num">05</span><span class="toc-line"></span><span class="toc-text">Education</span></a></li>
-          </ol>
-        </nav>
-      </div>
-
-      <div class="side-bottom">
-        <ul class="links">
-          <li><a href="mailto:popatmodhwadiyacontact@gmail.com">Email</a></li>
-          <li><a href="https://github.com/popat-modhwadiya" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.linkedin.com/in/popat-modhwadiya/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <div class="side-meta">
-          <span>Ahmedabad, India</span>
-        </div>
-      </div>
-    </header>
-
-    <!-- RIGHT: scrolling content -->
-    <main id="content" class="main">
-
-      <section id="about" class="block" aria-labelledby="about-h">
-        <h2 id="about-h" class="block-title"><span>01</span>About</h2>
-        <div class="prose">
-          <p>
-            I'm a software engineer at <strong>Silver Touch Technologies</strong>, where I design and
-            build the backend of AI platforms used in government and enterprise projects. My work sits
-            where backend engineering meets LLMs: turning long, messy documents into structured,
-            trustworthy data.
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="status"><span class="dot"></span>Open to backend engineering roles</p>
+          <h1>Backend engineer building reliable systems for AI and payments.</h1>
+          <p class="lead">
+            I'm Popat, a software engineer at Silver Touch Technologies in Ahmedabad. I build
+            production LLM and RAG platforms, and I design Java and Spring Boot microservices
+            where every request is idempotent and every rupee is accounted for.
           </p>
-          <p>
-            Most of what I care about is the unglamorous part of a system: jobs that
-            <em>checkpoint and recover</em> instead of starting over, queues that absorb load, caches
-            that keep responses fast, and permissions that match exactly what the client asked for.
-          </p>
-          <p>
-            Outside work, I'm building a <strong>digital banking and payments platform</strong> in Java
-            and Spring Boot to understand how money moves safely through distributed systems:
-            ledgers, sagas and idempotency.
+          <div class="actions">
+            <a class="btn btn-dark" href="#projects">See my work</a>
+            <a class="btn btn-line" href="mailto:popatmodhwadiyacontact@gmail.com">Get in touch</a>
+          </div>
+          <p class="social">
+            <a href="https://github.com/popat-modhwadiya" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/popat-modhwadiya/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </p>
         </div>
-      </section>
 
-      <section id="experience" class="block" aria-labelledby="exp-h">
-        <h2 id="exp-h" class="block-title"><span>02</span>Experience</h2>
+        <figure class="diagram">
+          <p class="swipe">Swipe to see the full diagram →</p>
+          <div class="diagram-scroll">
+            <svg viewBox="0 0 600 480" role="img" aria-labelledby="dg-t dg-d">
+              <title id="dg-t">Payment flow of my digital banking platform</title>
+              <desc id="dg-d">A client calls the API gateway, which routes to the payment service. The payment service checks idempotency keys in Redis and publishes saga events to Kafka. Account, ledger and Spring AI services consume the events; account and ledger services store data in PostgreSQL.</desc>
+              <defs>
+                <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0 0 L10 5 L0 10 z" fill="#141414" />
+                </marker>
+              </defs>
 
-        <ol class="timeline">
-          <li class="entry">
-            <p class="entry-date">Jul 2026 — Present</p>
-            <div class="entry-body">
-              <h3>Software Engineer <span class="at">· Silver Touch Technologies</span></h3>
-              <ul class="points">
-                <li>Built a multi-stage LLM pipeline for an AI document-appraisal platform: semantic chunking, ontology-driven extraction and cross-document linking.</li>
-                <li>Designed a 4-stage rule-extraction pipeline and a FastAPI service that turns documents into rules and knowledge graphs.</li>
-                <li>Made long-running jobs fault-tolerant with checkpointing, recovery and cancellation; fixed publishing of very large documents.</li>
-                <li>Improved entity extraction from complex tables by tuning prompts and rules, validated on 143 sample tables.</li>
-                <li>Implemented role-based access control from client requirements, with human-in-the-loop review of AI-extracted content.</li>
-                <li>Added configurable LLM providers and schema versioning, kept in sync with metadata and vector embeddings.</li>
-              </ul>
-              <ul class="chips"><li>Python</li><li>FastAPI</li><li>LLMs</li><li>Qdrant</li><li>RBAC</li></ul>
+              <!-- client -->
+              <rect class="sh" x="26" y="36" width="150" height="60" rx="10" />
+              <rect class="box" x="20" y="30" width="150" height="60" rx="10" />
+              <text class="t" x="95" y="56" text-anchor="middle">Web / mobile</text>
+              <text class="s" x="95" y="74" text-anchor="middle">client app</text>
+
+              <!-- gateway -->
+              <rect class="sh" x="246" y="36" width="170" height="60" rx="10" />
+              <rect class="box" x="240" y="30" width="170" height="60" rx="10" />
+              <text class="t" x="325" y="56" text-anchor="middle">API Gateway</text>
+              <text class="s" x="325" y="74" text-anchor="middle">JWT · Auth0</text>
+
+              <line class="ln" x1="170" y1="60" x2="236" y2="60" marker-end="url(#ar)" />
+              <text class="lb" x="203" y="50" text-anchor="middle">HTTPS</text>
+
+              <!-- payment service (accent) -->
+              <line class="ln" x1="325" y1="90" x2="325" y2="136" marker-end="url(#ar)" />
+              <text class="lb" x="333" y="118">POST /payments</text>
+              <rect class="sh" x="241" y="146" width="180" height="66" rx="10" />
+              <rect class="box accent" x="235" y="140" width="180" height="66" rx="10" />
+              <text class="t w" x="325" y="168" text-anchor="middle">Payment service</text>
+              <text class="s w" x="325" y="187" text-anchor="middle">saga orchestrator</text>
+
+              <!-- redis -->
+              <line class="ln dash" x1="415" y1="173" x2="456" y2="173" marker-end="url(#ar)" />
+              <rect class="sh" x="466" y="151" width="120" height="50" rx="10" />
+              <rect class="box" x="460" y="145" width="120" height="50" rx="10" />
+              <text class="t" x="520" y="166" text-anchor="middle">Redis</text>
+              <text class="s" x="520" y="183" text-anchor="middle">idempotency keys</text>
+
+              <!-- kafka -->
+              <line class="ln" x1="325" y1="206" x2="325" y2="246" marker-end="url(#ar)" />
+              <rect x="20" y="252" width="560" height="48" rx="24" fill="#141414" />
+              <text class="t w" x="48" y="281">Kafka</text>
+              <text class="s w2" x="104" y="281">payment.requested → funds.held → payment.posted</text>
+
+              <!-- consumers -->
+              <line class="ln" x1="110" y1="300" x2="110" y2="336" marker-end="url(#ar)" marker-start="url(#ar)" />
+              <line class="ln" x1="300" y1="300" x2="300" y2="336" marker-end="url(#ar)" />
+              <line class="ln" x1="490" y1="300" x2="490" y2="336" marker-end="url(#ar)" marker-start="url(#ar)" />
+
+              <rect class="sh" x="26" y="346" width="170" height="60" rx="10" />
+              <rect class="box" x="20" y="340" width="170" height="60" rx="10" />
+              <text class="t" x="105" y="366" text-anchor="middle">Account service</text>
+              <text class="s" x="105" y="384" text-anchor="middle">balances &amp; holds</text>
+
+              <rect class="sh" x="231" y="346" width="150" height="60" rx="10" />
+              <rect class="box" x="225" y="340" width="150" height="60" rx="10" />
+              <text class="t" x="300" y="366" text-anchor="middle">Spring AI</text>
+              <text class="s" x="300" y="384" text-anchor="middle">RAG · MCP tools</text>
+
+              <rect class="sh" x="416" y="346" width="170" height="60" rx="10" />
+              <rect class="box" x="410" y="340" width="170" height="60" rx="10" />
+              <text class="t" x="495" y="366" text-anchor="middle">Ledger service</text>
+              <text class="s" x="495" y="384" text-anchor="middle">double-entry postings</text>
+
+              <!-- databases -->
+              <g class="db">
+                <path d="M70 420 v30 a35 9 0 0 0 70 0 v-30" />
+                <ellipse cx="105" cy="420" rx="35" ry="9" />
+              </g>
+              <text class="s" x="150" y="448">PostgreSQL</text>
+              <g class="db">
+                <path d="M460 420 v30 a35 9 0 0 0 70 0 v-30" />
+                <ellipse cx="495" cy="420" rx="35" ry="9" />
+              </g>
+              <text class="s" x="390" y="448">PostgreSQL</text>
+              <line class="ln thin" x1="105" y1="400" x2="105" y2="411" />
+              <line class="ln thin" x1="495" y1="400" x2="495" y2="411" />
+            </svg>
+          </div>
+          <figcaption>Payment flow of the banking platform I'm building: Kafka saga, idempotency keys, double-entry ledger.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- KEY FIGURES -->
+    <section class="figures" aria-label="Key figures">
+      <div class="wrap figures-in">
+        <div><strong>1 yr</strong><span>building production systems at Silver Touch</span></div>
+        <div><strong>4-stage</strong><span>LLM rule-extraction pipeline I designed</span></div>
+        <div><strong>143</strong><span>tables used to validate entity extraction</span></div>
+        <div><strong>9.07</strong><span>B.E. CGPA, L.D. College of Engineering</span></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="band white" id="about">
+      <div class="wrap split">
+        <div>
+          <h2>About</h2>
+          <p class="kicker">Backend first, with a strong AI and payments focus.</p>
+        </div>
+        <div>
+          <div class="prose">
+            <p>
+              I started with a Diploma in Computer Engineering in Porbandar and then joined L.D. College of
+              Engineering, Ahmedabad, for my B.E. Today I work where backend engineering meets LLMs: turning
+              long, messy documents into structured, trustworthy data.
+            </p>
+            <p>
+              I care most about the parts of a system users never see: jobs that checkpoint and recover
+              instead of starting over, queues that absorb load, and permissions that match exactly what
+              the client asked for.
+            </p>
+          </div>
+          <div class="focus">
+            <div>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="7" width="28" height="9" rx="2"/><rect x="6" y="24" width="28" height="9" rx="2"/><circle cx="11" cy="11.5" r="1.5" class="f"/><circle cx="11" cy="28.5" r="1.5" class="f"/></svg>
+              <h3>Backend &amp; APIs</h3>
+              <p>Java, Spring Boot and FastAPI services with clean REST APIs, JPA and Spring Security.</p>
             </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Jan — Jun 2026</p>
-            <div class="entry-body">
-              <h3>Software Engineer Intern <span class="at">· Silver Touch Technologies</span></h3>
-              <ul class="points">
-                <li>Built a RAG assistant end to end: PDF ingestion, embeddings, vector search, async processing on RabbitMQ, Redis caching and JWT authentication.</li>
-                <li>Delivered real-time features with SSE and WebSockets, plus PDF/Excel export, pagination and approval workflows.</li>
-              </ul>
-              <ul class="chips"><li>RabbitMQ</li><li>Redis</li><li>JWT</li><li>SSE</li><li>WebSockets</li></ul>
+            <div>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="6"/><circle cx="8" cy="9" r="3"/><circle cx="32" cy="9" r="3"/><circle cx="8" cy="31" r="3"/><circle cx="32" cy="31" r="3"/><path d="M10.5 11 L15.5 16 M29.5 11 L24.5 16 M10.5 29 L15.5 24 M29.5 29 L24.5 24"/></svg>
+              <h3>AI systems</h3>
+              <p>RAG pipelines, embeddings and vector search, LLM extraction and Spring AI with MCP.</p>
             </div>
-          </li>
-        </ol>
-      </section>
-
-      <section id="projects" class="block" aria-labelledby="proj-h">
-        <h2 id="proj-h" class="block-title"><span>03</span>Projects</h2>
-
-        <div class="projects">
-          <article class="project featured">
-            <div class="project-head">
-              <p class="project-type">Personal project</p>
-              <span class="status">In progress</span>
+            <div>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="10" width="30" height="20" rx="3"/><path d="M5 16 H35"/><path d="M10 24 H18"/></svg>
+              <h3>Payments</h3>
+              <p>Idempotency, sagas, ledgers and reconciliation: how money moves safely between services.</p>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="band" id="experience">
+      <div class="wrap">
+        <div class="head">
+          <h2>Experience</h2>
+          <p>Silver Touch Technologies Ltd. · Ahmedabad · Jan 2026 – present</p>
+        </div>
+
+        <article class="job">
+          <div class="job-side">
+            <h3>Software Engineer</h3>
+            <p class="when">Jul 2026 – present</p>
+          </div>
+          <div class="job-main">
+            <ul class="list">
+              <li>Built a multi-stage LLM pipeline for an AI document-appraisal platform: semantic chunking, ontology-driven extraction and cross-document linking.</li>
+              <li>Designed a 4-stage rule-extraction pipeline and a FastAPI service that turns documents into rules and knowledge graphs.</li>
+              <li>Made long-running jobs fault-tolerant with checkpointing, recovery and cancellation; fixed publishing of very large documents.</li>
+              <li>Improved entity extraction from complex tables by tuning prompts and rules, validated on 143 sample tables.</li>
+              <li>Implemented role-based access control from client requirements, with human-in-the-loop review of AI-extracted content.</li>
+              <li>Added configurable LLM providers and schema versioning, kept in sync with metadata and vector embeddings.</li>
+            </ul>
+            <p class="tags"><span>Python</span><span>FastAPI</span><span>LLMs</span><span>Qdrant</span><span>RBAC</span></p>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-side">
+            <h3>Software Engineer Intern</h3>
+            <p class="when">Jan 2026 – Jun 2026</p>
+          </div>
+          <div class="job-main">
+            <ul class="list">
+              <li>Built a RAG assistant end to end: PDF ingestion, embeddings, vector search, async processing on RabbitMQ, Redis caching and JWT authentication.</li>
+              <li>Delivered real-time features with SSE and WebSockets, plus PDF/Excel export, pagination and approval workflows.</li>
+            </ul>
+            <p class="tags"><span>RabbitMQ</span><span>Redis</span><span>JWT</span><span>SSE</span><span>WebSockets</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="band white" id="projects">
+      <div class="wrap">
+        <div class="head">
+          <h2>Projects</h2>
+          <p>One system I'm building on my own, and two I've shipped at work.</p>
+        </div>
+
+        <article class="feature">
+          <div class="feature-text">
+            <p class="meta">Personal project · <span class="live">In progress</span></p>
             <h3>Digital Banking &amp; Payments Platform</h3>
             <p>
               Core banking microservices for accounts, payments and a ledger, designed with domain-driven
               design. Payments run as a Kafka saga with holds, postings, retries and idempotency keys, so a
               retried request never moves money twice.
             </p>
-            <ul class="points">
-              <li>Auditable, ledger-based transaction history, with balances kept separate from transactions.</li>
+            <ul class="list">
+              <li>Auditable ledger: balances kept separate from the transaction history.</li>
               <li>JWT and Auth0 for user requests and service-to-service calls.</li>
               <li>Spring AI with local LLMs, a compliance-aware RAG pipeline and access-controlled MCP tools.</li>
             </ul>
-            <ul class="chips"><li>Java 17</li><li>Spring Boot</li><li>Spring Data JPA</li><li>Kafka</li><li>Auth0</li><li>Spring AI</li></ul>
-          </article>
+            <p class="tags"><span>Java 17</span><span>Spring Boot</span><span>Spring Data JPA</span><span>Kafka</span><span>Auth0</span><span>Spring AI</span></p>
+          </div>
+          <div class="ledger">
+            <p class="ledger-title">Ledger postings for one payment</p>
+            <div class="scroll">
+              <table>
+                <thead><tr><th>Entry</th><th>Account</th><th class="num">Debit</th><th class="num">Credit</th></tr></thead>
+                <tbody>
+                  <tr><td>PAY-1042</td><td>Customer wallet</td><td class="num">2,500.00</td><td class="num">—</td></tr>
+                  <tr><td>PAY-1042</td><td>Merchant settlement</td><td class="num">—</td><td class="num">2,500.00</td></tr>
+                  <tr class="sum"><td colspan="2">Balanced</td><td class="num">2,500.00</td><td class="num">2,500.00</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note">Example data. Every payment posts equal debits and credits.</p>
+          </div>
+        </article>
 
-          <article class="project">
-            <p class="project-type">Built at work</p>
+        <div class="pair">
+          <article class="proj">
+            <p class="meta">Built at work</p>
             <h3>Document Intelligence Pipeline</h3>
-            <p>
-              Reads long technical reports, extracts entities and rules, and links facts across documents
-              into knowledge graphs. Long jobs checkpoint and resume after failure.
-            </p>
-            <ul class="chips"><li>FastAPI</li><li>LLMs</li><li>Qdrant</li><li>Async jobs</li></ul>
+            <p>Reads long technical reports, extracts entities and rules, and links facts across documents into knowledge graphs. Long jobs checkpoint and resume after failure.</p>
+            <ol class="flow"><li>Ingest</li><li>Chunk</li><li>Extract</li><li>Link</li><li>Graph</li></ol>
+            <p class="tags"><span>FastAPI</span><span>LLMs</span><span>Qdrant</span></p>
           </article>
-
-          <article class="project">
-            <p class="project-type">Built at work</p>
+          <article class="proj">
+            <p class="meta">Built at work</p>
             <h3>Enterprise RAG Assistant</h3>
-            <p>
-              Question answering over uploaded PDFs. Ingestion runs as async jobs on RabbitMQ, answers
-              are cached in Redis, and every request is authenticated with JWT.
-            </p>
-            <ul class="chips"><li>RAG</li><li>Embeddings</li><li>RabbitMQ</li><li>Redis</li></ul>
+            <p>Question answering over uploaded PDFs. Ingestion runs as async jobs on RabbitMQ, answers are cached in Redis, and every request is authenticated with JWT.</p>
+            <ol class="flow"><li>Upload</li><li>Queue</li><li>Embed</li><li>Search</li><li>Answer</li></ol>
+            <p class="tags"><span>RAG</span><span>RabbitMQ</span><span>Redis</span><span>JWT</span></p>
           </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="skills" class="block" aria-labelledby="skills-h">
-        <h2 id="skills-h" class="block-title"><span>04</span>Skills</h2>
+    <!-- SKILLS -->
+    <section class="band" id="skills">
+      <div class="wrap">
+        <div class="head">
+          <h2>Skills</h2>
+          <p>The tools I build with, from Java services to AI pipelines.</p>
+        </div>
+        <div class="skills">
+          <div class="row"><h3>Languages</h3><p class="tags"><span class="key">Java (8/17)</span><span>Python</span><span>SQL</span><span>JavaScript</span></p></div>
+          <div class="row"><h3>Backend</h3><p class="tags"><span class="key">Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate</span><span>Spring Security (JWT)</span><span>FastAPI</span></p></div>
+          <div class="row"><h3>Architecture</h3><p class="tags"><span>REST APIs</span><span>Microservices</span><span>Event-driven systems</span><span>SSE / WebSockets</span></p></div>
+          <div class="row"><h3>Databases</h3><p class="tags"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Qdrant</span></p></div>
+          <div class="row"><h3>Messaging &amp; cache</h3><p class="tags"><span>Kafka</span><span>RabbitMQ</span><span>Redis</span></p></div>
+          <div class="row"><h3>Testing</h3><p class="tags"><span>JUnit 5</span><span>Mockito</span></p></div>
+          <div class="row"><h3>DevOps &amp; cloud</h3><p class="tags"><span>Git</span><span>Maven</span><span>Docker</span><span>Jenkins</span><span>GitHub Actions</span><span>AWS (EC2, S3, RDS)</span><span>Linux</span></p></div>
+          <div class="row"><h3>Monitoring</h3><p class="tags"><span>Spring Boot Actuator</span><span>Micrometer</span><span>Prometheus</span><span>Grafana</span></p></div>
+          <div class="row"><h3>AI</h3><p class="tags"><span>Spring AI</span><span>RAG</span><span>LLM APIs</span><span>Embeddings &amp; vector search</span><span>Prompt engineering</span></p></div>
+          <div class="row"><h3>API tools</h3><p class="tags"><span>Swagger / OpenAPI</span><span>Postman</span></p></div>
+          <div class="row"><h3>Practices</h3><p class="tags"><span>OOP</span><span>Data structures &amp; algorithms</span><span>Design patterns</span><span>Agile / Scrum</span></p></div>
+          <div class="row"><h3>Also</h3><p class="tags"><span>Next.js (basic)</span><span>Claude Code</span><span>GitHub Copilot</span></p></div>
+        </div>
+      </div>
+    </section>
 
-        <dl class="skills">
-          <div><dt>Languages</dt><dd>Python, JavaScript</dd></div>
-          <div><dt>Backend</dt><dd>FastAPI, REST APIs, async job pipelines, checkpointing &amp; recovery</dd></div>
-          <div><dt>AI / LLM</dt><dd>LLMs, prompt engineering, RAG, embeddings, vector search, semantic chunking, knowledge extraction</dd></div>
-          <div><dt>Data</dt><dd>Qdrant (vector DB)</dd></div>
-          <div><dt>Messaging &amp; cache</dt><dd>RabbitMQ, Redis</dd></div>
-          <div><dt>Security</dt><dd>JWT authentication, role-based access control</dd></div>
-          <div><dt>Real-time</dt><dd>SSE, WebSockets</dd></div>
-          <div><dt>Other</dt><dd>PDF/Excel processing, Next.js</dd></div>
-          <div><dt>Tools</dt><dd>Git, Claude Code, GitHub Copilot</dd></div>
-        </dl>
-      </section>
+    <!-- EDUCATION -->
+    <section class="band white" id="education">
+      <div class="wrap">
+        <div class="head">
+          <h2>Education</h2>
+          <p>Both programmes affiliated with Gujarat Technological University.</p>
+        </div>
+        <div class="edu">
+          <article>
+            <p class="cgpa">9.07<small>/10 CGPA</small></p>
+            <h3>B.E. Computer Engineering</h3>
+            <p>L.D. College of Engineering, Ahmedabad</p>
+            <p class="when">2023 – 2026</p>
+          </article>
+          <article>
+            <p class="cgpa">9.15<small>/10 CGPA</small></p>
+            <h3>Diploma in Computer Engineering</h3>
+            <p>Government Polytechnic, Porbandar</p>
+            <p class="when">2020 – 2023</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section id="education" class="block" aria-labelledby="edu-h">
-        <h2 id="edu-h" class="block-title"><span>05</span>Education</h2>
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-in">
+        <div>
+          <h2>Let's talk about your backend team.</h2>
+          <p>I'm open to backend engineering roles in Java, Spring Boot and fintech. Email is the best way to reach me.</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn btn-light" href="mailto:popatmodhwadiyacontact@gmail.com">popatmodhwadiyacontact@gmail.com</a>
+          <p>
+            <a href="https://github.com/popat-modhwadiya" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/popat-modhwadiya/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <ol class="timeline">
-          <li class="entry">
-            <p class="entry-date">2023 — 2026</p>
-            <div class="entry-body">
-              <h3>B.E. Computer Engineering</h3>
-              <p class="sub">L.D. College of Engineering, Ahmedabad · GTU</p>
-              <p class="score">CGPA <strong>9.07</strong> / 10</p>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">2020 — 2023</p>
-            <div class="entry-body">
-              <h3>Diploma in Computer Engineering</h3>
-              <p class="sub">Government Polytechnic, Porbandar · GTU</p>
-              <p class="score">CGPA <strong>9.15</strong> / 10</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section class="block contact" aria-labelledby="contact-h">
-        <h2 id="contact-h" class="contact-title">Let's build something reliable.</h2>
-        <p>The best way to reach me is email.</p>
-        <a class="btn" href="mailto:popatmodhwadiyacontact@gmail.com">popatmodhwadiyacontact@gmail.com</a>
-      </section>
-
-      <footer class="footer">
-        <p>Hand-coded in HTML and CSS. Set in Inter and JetBrains Mono. © <span id="year">2027</span> Popat Modhwadiya.</p>
-      </footer>
-    </main>
-  </div>
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <p>© <span id="year">2027</span> Popat Modhwadiya · Ahmedabad, India</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    // Highlight the section in view
-    const links = [...document.querySelectorAll('.toc a')];
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-      });
-    }, { rootMargin: '-35% 0px -60% 0px' });
-    document.querySelectorAll('.block[id]').forEach(s => obs.observe(s));
+    {
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const navLinks = [...document.querySelectorAll('.nav nav a')];
+      const spy = new IntersectionObserver(entries => {
+        for (const e of entries) {
+          if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+        }
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+    }
   </script>
 </body>
 </html>
