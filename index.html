@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Popat Modhwadiya · Software Engineer</title>
+  <meta name="description" content="Popat Modhwadiya is a software engineer in Ahmedabad building reliable backend systems and production AI pipelines." />
+  <meta property="og:title" content="Popat Modhwadiya · Software Engineer" />
+  <meta property="og:description" content="Reliable backend systems and production AI pipelines." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#fbfbfc" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <div class="layout">
+    <!-- LEFT: fixed identity column -->
+    <header class="side">
+      <div class="side-top">
+        <p class="kicker"><span class="dot" aria-hidden="true"></span>Open to backend engineering roles</p>
+        <h1 class="name">Popat Modhwadiya</h1>
+        <p class="role">Software Engineer</p>
+        <p class="tagline">I build reliable backend systems and production AI pipelines: async jobs, queues, caching and access control that hold up under real workloads.</p>
+
+        <nav class="toc" aria-label="Sections">
+          <ol>
+            <li><a href="#about"><span class="toc-num">01</span><span class="toc-line"></span><span class="toc-text">About</span></a></li>
+            <li><a href="#experience"><span class="toc-num">02</span><span class="toc-line"></span><span class="toc-text">Experience</span></a></li>
+            <li><a href="#projects"><span class="toc-num">03</span><span class="toc-line"></span><span class="toc-text">Projects</span></a></li>
+            <li><a href="#skills"><span class="toc-num">04</span><span class="toc-line"></span><span class="toc-text">Skills</span></a></li>
+            <li><a href="#education"><span class="toc-num">05</span><span class="toc-line"></span><span class="toc-text">Education</span></a></li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="side-bottom">
+        <ul class="links">
+          <li><a href="mailto:popatmodhwadiyacontact@gmail.com">Email</a></li>
+          <li><a href="https://github.com/popat-modhwadiya" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/popat-modhwadiya/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <div class="side-meta">
+          <span>Ahmedabad, India</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- RIGHT: scrolling content -->
+    <main id="content" class="main">
+
+      <section id="about" class="block" aria-labelledby="about-h">
+        <h2 id="about-h" class="block-title"><span>01</span>About</h2>
+        <div class="prose">
+          <p>
+            I'm a software engineer at <strong>Silver Touch Technologies</strong>, where I design and
+            build the backend of AI platforms used in government and enterprise projects. My work sits
+            where backend engineering meets LLMs: turning long, messy documents into structured,
+            trustworthy data.
+          </p>
+          <p>
+            Most of what I care about is the unglamorous part of a system: jobs that
+            <em>checkpoint and recover</em> instead of starting over, queues that absorb load, caches
+            that keep responses fast, and permissions that match exactly what the client asked for.
+          </p>
+          <p>
+            Outside work, I'm building a <strong>digital banking and payments platform</strong> in Java
+            and Spring Boot to understand how money moves safely through distributed systems:
+            ledgers, sagas and idempotency.
+          </p>
+        </div>
+      </section>
+
+      <section id="experience" class="block" aria-labelledby="exp-h">
+        <h2 id="exp-h" class="block-title"><span>02</span>Experience</h2>
+
+        <ol class="timeline">
+          <li class="entry">
+            <p class="entry-date">Jul 2026 — Present</p>
+            <div class="entry-body">
+              <h3>Software Engineer <span class="at">· Silver Touch Technologies</span></h3>
+              <ul class="points">
+                <li>Built a multi-stage LLM pipeline for an AI document-appraisal platform: semantic chunking, ontology-driven extraction and cross-document linking.</li>
+                <li>Designed a 4-stage rule-extraction pipeline and a FastAPI service that turns documents into rules and knowledge graphs.</li>
+                <li>Made long-running jobs fault-tolerant with checkpointing, recovery and cancellation; fixed publishing of very large documents.</li>
+                <li>Improved entity extraction from complex tables by tuning prompts and rules, validated on 143 sample tables.</li>
+                <li>Implemented role-based access control from client requirements, with human-in-the-loop review of AI-extracted content.</li>
+                <li>Added configurable LLM providers and schema versioning, kept in sync with metadata and vector embeddings.</li>
+              </ul>
+              <ul class="chips"><li>Python</li><li>FastAPI</li><li>LLMs</li><li>Qdrant</li><li>RBAC</li></ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Jan — Jun 2026</p>
+            <div class="entry-body">
+              <h3>Software Engineer Intern <span class="at">· Silver Touch Technologies</span></h3>
+              <ul class="points">
+                <li>Built a RAG assistant end to end: PDF ingestion, embeddings, vector search, async processing on RabbitMQ, Redis caching and JWT authentication.</li>
+                <li>Delivered real-time features with SSE and WebSockets, plus PDF/Excel export, pagination and approval workflows.</li>
+              </ul>
+              <ul class="chips"><li>RabbitMQ</li><li>Redis</li><li>JWT</li><li>SSE</li><li>WebSockets</li></ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="projects" class="block" aria-labelledby="proj-h">
+        <h2 id="proj-h" class="block-title"><span>03</span>Projects</h2>
+
+        <div class="projects">
+          <article class="project featured">
+            <div class="project-head">
+              <p class="project-type">Personal project</p>
+              <span class="status">In progress</span>
+            </div>
+            <h3>Digital Banking &amp; Payments Platform</h3>
+            <p>
+              Core banking microservices for accounts, payments and a ledger, designed with domain-driven
+              design. Payments run as a Kafka saga with holds, postings, retries and idempotency keys, so a
+              retried request never moves money twice.
+            </p>
+            <ul class="points">
+              <li>Auditable, ledger-based transaction history, with balances kept separate from transactions.</li>
+              <li>JWT and Auth0 for user requests and service-to-service calls.</li>
+              <li>Spring AI with local LLMs, a compliance-aware RAG pipeline and access-controlled MCP tools.</li>
+            </ul>
+            <ul class="chips"><li>Java 17</li><li>Spring Boot</li><li>Spring Data JPA</li><li>Kafka</li><li>Auth0</li><li>Spring AI</li></ul>
+          </article>
+
+          <article class="project">
+            <p class="project-type">Built at work</p>
+            <h3>Document Intelligence Pipeline</h3>
+            <p>
+              Reads long technical reports, extracts entities and rules, and links facts across documents
+              into knowledge graphs. Long jobs checkpoint and resume after failure.
+            </p>
+            <ul class="chips"><li>FastAPI</li><li>LLMs</li><li>Qdrant</li><li>Async jobs</li></ul>
+          </article>
+
+          <article class="project">
+            <p class="project-type">Built at work</p>
+            <h3>Enterprise RAG Assistant</h3>
+            <p>
+              Question answering over uploaded PDFs. Ingestion runs as async jobs on RabbitMQ, answers
+              are cached in Redis, and every request is authenticated with JWT.
+            </p>
+            <ul class="chips"><li>RAG</li><li>Embeddings</li><li>RabbitMQ</li><li>Redis</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="block" aria-labelledby="skills-h">
+        <h2 id="skills-h" class="block-title"><span>04</span>Skills</h2>
+
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, JavaScript</dd></div>
+          <div><dt>Backend</dt><dd>FastAPI, REST APIs, async job pipelines, checkpointing &amp; recovery</dd></div>
+          <div><dt>AI / LLM</dt><dd>LLMs, prompt engineering, RAG, embeddings, vector search, semantic chunking, knowledge extraction</dd></div>
+          <div><dt>Data</dt><dd>Qdrant (vector DB)</dd></div>
+          <div><dt>Messaging &amp; cache</dt><dd>RabbitMQ, Redis</dd></div>
+          <div><dt>Security</dt><dd>JWT authentication, role-based access control</dd></div>
+          <div><dt>Real-time</dt><dd>SSE, WebSockets</dd></div>
+          <div><dt>Other</dt><dd>PDF/Excel processing, Next.js</dd></div>
+          <div><dt>Tools</dt><dd>Git, Claude Code, GitHub Copilot</dd></div>
+        </dl>
+      </section>
+
+      <section id="education" class="block" aria-labelledby="edu-h">
+        <h2 id="edu-h" class="block-title"><span>05</span>Education</h2>
+
+        <ol class="timeline">
+          <li class="entry">
+            <p class="entry-date">2023 — 2026</p>
+            <div class="entry-body">
+              <h3>B.E. Computer Engineering</h3>
+              <p class="sub">L.D. College of Engineering, Ahmedabad · GTU</p>
+              <p class="score">CGPA <strong>9.07</strong> / 10</p>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">2020 — 2023</p>
+            <div class="entry-body">
+              <h3>Diploma in Computer Engineering</h3>
+              <p class="sub">Government Polytechnic, Porbandar · GTU</p>
+              <p class="score">CGPA <strong>9.15</strong> / 10</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block contact" aria-labelledby="contact-h">
+        <h2 id="contact-h" class="contact-title">Let's build something reliable.</h2>
+        <p>The best way to reach me is email.</p>
+        <a class="btn" href="mailto:popatmodhwadiyacontact@gmail.com">popatmodhwadiyacontact@gmail.com</a>
+      </section>
+
+      <footer class="footer">
+        <p>Hand-coded in HTML and CSS. Set in Inter and JetBrains Mono. © <span id="year">2027</span> Popat Modhwadiya.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Highlight the section in view
+    const links = [...document.querySelectorAll('.toc a')];
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+      });
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    document.querySelectorAll('.block[id]').forEach(s => obs.observe(s));
+  </script>
+</body>
+</html>
