@@ -5,7 +5,7 @@ A static site: `index.html`, `styles.css` and `favicon.svg`. No build step neede
 ## Edit
 - Text: open `index.html`. Each section starts with a comment like `<!-- SKILLS -->`.
 - Colors: change the variables at the top of `styles.css`. The site is light mode only.
-- Skills: keep only what you can defend in an interview. Add new ones (Java, Spring Boot...) as you learn them.
+- Skills: edit the rows in the `<!-- SKILLS -->` section of `index.html`.
 
 ## Deploy on Vercel
 1. Push this folder to a GitHub repository.
